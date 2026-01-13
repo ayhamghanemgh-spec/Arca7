@@ -1,0 +1,19 @@
+/* Minimal CSS placeholder to avoid 404 and provide safe defaults */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Small utility to ensure app container centers on narrow screens */
+.max-w-md {
+  max-width: 420px;
+}
+
+/* Ensure textarea and inputs inherit font */
+input, textarea, button {
+  font-family: inherit;
+}

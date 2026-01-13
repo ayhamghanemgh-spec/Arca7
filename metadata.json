@@ -1,0 +1,10 @@
+
+{
+  "name": "ARKAN Connect",
+  "description": "ARKAN Team Official Communication App",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "notifications"
+  ]
+}
